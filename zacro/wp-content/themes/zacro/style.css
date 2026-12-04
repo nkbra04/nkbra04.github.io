@@ -1,0 +1,67 @@
+/*
+Theme Name: ZACRO
+Description: Tema experiencia ZACRO — landing tipo TV retro (splash + home) construida a medida sobre WordPress. Fase 1: esqueleto navegable sin marco visual ni efectos.
+Author: ZACRO
+Version: 0.1.0
+Requires at least: 6.0
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: zacro
+*/
+
+/* ============================================================
+   Fase 1: estilos mínimos del esqueleto navegable.
+   El marco de TV, la tipografía pixel y los efectos CRT
+   llegan en las fases 2+ (ver CLAUDE.md en la raíz).
+   ============================================================ */
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: #0d0d0d;
+	color: #e0e0e0;
+	font-family: monospace;
+	text-align: center;
+}
+
+.zacro-skeleton h1 {
+	font-size: 2rem;
+	letter-spacing: 0.2em;
+	text-transform: uppercase;
+}
+
+.zacro-skeleton nav ul {
+	list-style: none;
+	margin: 2rem 0 0;
+	padding: 0;
+	display: grid;
+	gap: 1.25rem;
+}
+
+.zacro-skeleton nav a {
+	color: #e0e0e0;
+	text-decoration: none;
+	letter-spacing: 0.15em;
+	text-transform: uppercase;
+}
+
+.zacro-skeleton nav a:hover,
+.zacro-skeleton nav a:focus {
+	color: #ffffff;
+	text-decoration: underline;
+}
+
+.zacro-skeleton .volver {
+	display: inline-block;
+	margin-top: 2.5rem;
+	color: #555555;
+	font-size: 0.8rem;
+}
